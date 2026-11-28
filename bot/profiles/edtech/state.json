@@ -826,7 +826,14 @@
   "4106bb54e9fe39fe",
   "a265f067cd498172",
   "03baed0a0324c2fa",
-  "5665f35d74ceb08f"
+  "5665f35d74ceb08f",
+  "7385486d51d26eca",
+  "499d4dc88d77aaa5",
+  "307b4c1cdb7dfbdc",
+  "287b52641ba4333a",
+  "3a39e05310c09f0b",
+  "b391d813d5ad0eb4",
+  "e0d4f73a02365560"
  ],
  "seen_evergreen": [
   "walker-seed-launch",
@@ -844,7 +851,9 @@
   "brunson-epiphany-bridge",
   "hormozi-core-four",
   "hormozi-guarantee",
-  "brunson-attractive-character"
+  "brunson-attractive-character",
+  "brunson-false-beliefs",
+  "webinar-perfect"
  ],
- "last_sent_date": "2026-11-27"
+ "last_sent_date": "2026-11-28"
 }
