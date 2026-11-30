@@ -840,7 +840,14 @@
   "bad2d086f40da5c4",
   "6006a99f03201397",
   "fa2b54c364c638ca",
-  "1339de03bd582994"
+  "1339de03bd582994",
+  "e5a542af21d7bcce",
+  "9de9293a64a7c994",
+  "62d88c62cb147e1b",
+  "031d70f79e21e19a",
+  "80e06cf4c6429d3f",
+  "9da951642b1bb23a",
+  "5a5afad1bbdab1e0"
  ],
  "seen_evergreen": [
   "walker-seed-launch",
@@ -862,7 +869,9 @@
   "brunson-false-beliefs",
   "webinar-perfect",
   "walker-mental-triggers",
-  "hormozi-lead-magnet"
+  "hormozi-lead-magnet",
+  "hormozi-naming",
+  "brunson-hook-story-offer"
  ],
- "last_sent_date": "2026-11-29"
+ "last_sent_date": "2026-11-30"
 }
