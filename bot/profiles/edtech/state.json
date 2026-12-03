@@ -847,31 +847,18 @@
   "031d70f79e21e19a",
   "80e06cf4c6429d3f",
   "9da951642b1bb23a",
-  "5a5afad1bbdab1e0"
+  "5a5afad1bbdab1e0",
+  "97e571bce8bbf4d7",
+  "2554de9b4b2592b3",
+  "e44da25a09bcb2af",
+  "eb7cb7b730bf945e",
+  "d0b4ab3a18cebb4f",
+  "6a6feabd988f7d61",
+  "d7f829b8ef263bb9"
  ],
  "seen_evergreen": [
-  "walker-seed-launch",
-  "hormozi-grand-slam",
-  "cialdini-social-proof",
-  "creative-ugc",
-  "hormozi-value-equation",
-  "cialdini-commitment",
-  "metrics-ltv-cac",
-  "creative-angle-testing",
-  "brunson-value-ladder",
-  "metrics-one-metric",
-  "hormozi-give-give-ask",
-  "sabri-adgrid",
-  "brunson-epiphany-bridge",
-  "hormozi-core-four",
-  "hormozi-guarantee",
-  "brunson-attractive-character",
-  "brunson-false-beliefs",
-  "webinar-perfect",
-  "walker-mental-triggers",
-  "hormozi-lead-magnet",
-  "hormozi-naming",
-  "brunson-hook-story-offer"
+  "walker-plf",
+  "walker-sideways-letter"
  ],
- "last_sent_date": "2026-11-30"
+ "last_sent_date": "2026-12-03"
 }
