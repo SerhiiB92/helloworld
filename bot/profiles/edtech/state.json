@@ -854,11 +854,20 @@
   "eb7cb7b730bf945e",
   "d0b4ab3a18cebb4f",
   "6a6feabd988f7d61",
-  "d7f829b8ef263bb9"
+  "d7f829b8ef263bb9",
+  "47bb437d9fd2c3c2",
+  "9490acd456a8eed8",
+  "be1ebf6609df1268",
+  "295809045cf97959",
+  "8c0432a905e7a32a",
+  "b009d72f41f13fc0",
+  "e86e05680989cecf"
  ],
  "seen_evergreen": [
   "walker-plf",
-  "walker-sideways-letter"
+  "walker-sideways-letter",
+  "brunson-attractive-character",
+  "hormozi-give-give-ask"
  ],
- "last_sent_date": "2026-12-03"
+ "last_sent_date": "2026-12-04"
 }
