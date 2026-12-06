@@ -868,7 +868,14 @@
   "e4359d85c524ba9e",
   "62321bef86f2a948",
   "51555443819bb583",
-  "2be7ddaf2e20e48b"
+  "2be7ddaf2e20e48b",
+  "0a4f2fbd4bf16970",
+  "a560259e9a3bb4c8",
+  "253e9f78f1458683",
+  "dde9651411ee1433",
+  "5f87fb1102f37c47",
+  "8d5498f4ae307861",
+  "174e0e203f8f5938"
  ],
  "seen_evergreen": [
   "walker-plf",
@@ -876,7 +883,9 @@
   "brunson-attractive-character",
   "hormozi-give-give-ask",
   "walker-mental-triggers",
-  "hormozi-lead-magnet"
+  "hormozi-lead-magnet",
+  "brunson-hook-story-offer",
+  "hormozi-core-four"
  ],
- "last_sent_date": "2026-12-05"
+ "last_sent_date": "2026-12-06"
 }
