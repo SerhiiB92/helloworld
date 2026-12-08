@@ -882,7 +882,14 @@
   "3c690aadc0136bc8",
   "73e024a2995d5c58",
   "977cd6bc795fc586",
-  "4f729c1941ad6ef9"
+  "4f729c1941ad6ef9",
+  "c2bf4d47a3ef223b",
+  "9d61067b8c025f77",
+  "45df56c24957029a",
+  "9f94aad214c6f24f",
+  "a8adfd3f0e12ef73",
+  "40f0ceb4a9093488",
+  "24d87656dc41bbd3"
  ],
  "seen_evergreen": [
   "walker-plf",
@@ -894,7 +901,9 @@
   "brunson-hook-story-offer",
   "hormozi-core-four",
   "hormozi-naming",
-  "hormozi-guarantee"
+  "hormozi-guarantee",
+  "cialdini-social-proof",
+  "metrics-ltv-cac"
  ],
- "last_sent_date": "2026-12-07"
+ "last_sent_date": "2026-12-08"
 }
