@@ -889,7 +889,14 @@
   "9f94aad214c6f24f",
   "a8adfd3f0e12ef73",
   "40f0ceb4a9093488",
-  "24d87656dc41bbd3"
+  "24d87656dc41bbd3",
+  "a8fedd923e35eff0",
+  "6a82a532b0197179",
+  "877ea9d98cfcdb29",
+  "07c1eb9f3e0f1e79",
+  "b6d1804d42702e75",
+  "58f4c457174a11f7",
+  "02f32c4554fd6205"
  ],
  "seen_evergreen": [
   "walker-plf",
@@ -903,7 +910,9 @@
   "hormozi-naming",
   "hormozi-guarantee",
   "cialdini-social-proof",
-  "metrics-ltv-cac"
+  "metrics-ltv-cac",
+  "walker-seed-launch",
+  "creative-ugc"
  ],
- "last_sent_date": "2026-12-08"
+ "last_sent_date": "2026-12-09"
 }
