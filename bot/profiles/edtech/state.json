@@ -896,7 +896,14 @@
   "07c1eb9f3e0f1e79",
   "b6d1804d42702e75",
   "58f4c457174a11f7",
-  "02f32c4554fd6205"
+  "02f32c4554fd6205",
+  "26b61ef3087cf4f3",
+  "b7d5007d79680cbe",
+  "1583f6ee554f5388",
+  "b5e47b88f77fb84f",
+  "c9671220119530b0",
+  "3638fe84735981d9",
+  "bf9d93fb2e57f969"
  ],
  "seen_evergreen": [
   "walker-plf",
@@ -912,7 +919,9 @@
   "cialdini-social-proof",
   "metrics-ltv-cac",
   "walker-seed-launch",
-  "creative-ugc"
+  "creative-ugc",
+  "hormozi-value-equation",
+  "creative-angle-testing"
  ],
- "last_sent_date": "2026-12-09"
+ "last_sent_date": "2026-12-16"
 }
