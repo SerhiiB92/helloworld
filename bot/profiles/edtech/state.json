@@ -903,7 +903,14 @@
   "b5e47b88f77fb84f",
   "c9671220119530b0",
   "3638fe84735981d9",
-  "bf9d93fb2e57f969"
+  "bf9d93fb2e57f969",
+  "fc69d89bd576616e",
+  "3657499cf5d902fb",
+  "7799de36c8c64fe6",
+  "b59c566abb18e97d",
+  "030a82a9629236c8",
+  "b11ed299b905105c",
+  "5d4743efd43b2c0d"
  ],
  "seen_evergreen": [
   "walker-plf",
@@ -921,7 +928,9 @@
   "walker-seed-launch",
   "creative-ugc",
   "hormozi-value-equation",
-  "creative-angle-testing"
+  "creative-angle-testing",
+  "brunson-epiphany-bridge",
+  "brunson-false-beliefs"
  ],
- "last_sent_date": "2026-12-16"
+ "last_sent_date": "2026-12-17"
 }
