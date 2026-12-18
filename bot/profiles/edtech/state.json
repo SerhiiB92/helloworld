@@ -910,7 +910,14 @@
   "b59c566abb18e97d",
   "030a82a9629236c8",
   "b11ed299b905105c",
-  "5d4743efd43b2c0d"
+  "5d4743efd43b2c0d",
+  "506902a9df1aace9",
+  "1bf4391abca9649e",
+  "7ad3c2979d34e35d",
+  "5a2a8e9df8b35b65",
+  "448bfaa69984c163",
+  "2a6da256a1bf4547",
+  "583dd57dcf798989"
  ],
  "seen_evergreen": [
   "walker-plf",
@@ -930,7 +937,9 @@
   "hormozi-value-equation",
   "creative-angle-testing",
   "brunson-epiphany-bridge",
-  "brunson-false-beliefs"
+  "brunson-false-beliefs",
+  "hormozi-grand-slam",
+  "sabri-adgrid"
  ],
- "last_sent_date": "2026-12-17"
+ "last_sent_date": "2026-12-18"
 }
