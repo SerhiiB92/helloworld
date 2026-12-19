@@ -917,7 +917,14 @@
   "5a2a8e9df8b35b65",
   "448bfaa69984c163",
   "2a6da256a1bf4547",
-  "583dd57dcf798989"
+  "583dd57dcf798989",
+  "8a807178c964c7e1",
+  "e3a448b7fd3a1543",
+  "d0c295b8c83a5aa6",
+  "aaaf784ebb06b09b",
+  "ed808a35da3ede9a",
+  "98c34ae716ebf2a0",
+  "8cd76185b8034244"
  ],
  "seen_evergreen": [
   "walker-plf",
@@ -939,7 +946,9 @@
   "brunson-epiphany-bridge",
   "brunson-false-beliefs",
   "hormozi-grand-slam",
-  "sabri-adgrid"
+  "sabri-adgrid",
+  "webinar-perfect",
+  "cialdini-commitment"
  ],
- "last_sent_date": "2026-12-18"
+ "last_sent_date": "2026-12-19"
 }
