@@ -938,13 +938,22 @@
   "b6540cce0fcd9a4d",
   "d7a935b8cb53b460",
   "751016879a04e2ea",
-  "881474246b204ba5"
+  "881474246b204ba5",
+  "57256014133e512d",
+  "ca7a250d940a218f",
+  "2b5c76192f004648",
+  "889c78ce2f401f5b",
+  "8169a9bd37107fd4",
+  "119fd2ad7e49d2ee",
+  "b67089ceb71e78a4"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
   "brunson-value-ladder",
   "walker-sideways-letter",
-  "creative-angle-testing"
+  "creative-angle-testing",
+  "hormozi-grand-slam",
+  "cialdini-commitment"
  ],
- "last_sent_date": "2026-12-21"
+ "last_sent_date": "2026-12-22"
 }
