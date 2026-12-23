@@ -945,7 +945,14 @@
   "889c78ce2f401f5b",
   "8169a9bd37107fd4",
   "119fd2ad7e49d2ee",
-  "b67089ceb71e78a4"
+  "b67089ceb71e78a4",
+  "6cda3e9e76316573",
+  "fc545122c12d0e2b",
+  "2cfffb85d222334b",
+  "08b61a57504b324f",
+  "7e37c4fb82978d3d",
+  "157acee79ad6eff4",
+  "313e5873cb1834cd"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
@@ -953,7 +960,9 @@
   "walker-sideways-letter",
   "creative-angle-testing",
   "hormozi-grand-slam",
-  "cialdini-commitment"
+  "cialdini-commitment",
+  "sabri-adgrid",
+  "metrics-ltv-cac"
  ],
- "last_sent_date": "2026-12-22"
+ "last_sent_date": "2026-12-23"
 }
