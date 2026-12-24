@@ -952,7 +952,14 @@
   "08b61a57504b324f",
   "7e37c4fb82978d3d",
   "157acee79ad6eff4",
-  "313e5873cb1834cd"
+  "313e5873cb1834cd",
+  "09bfb5a6e45d0137",
+  "9d642a14835733be",
+  "2eed11b771d70378",
+  "aeff098ce11f8c92",
+  "dadc6269e133376e",
+  "e14ebceb03dee935",
+  "8e78f6b1991e39d2"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
@@ -962,7 +969,9 @@
   "hormozi-grand-slam",
   "cialdini-commitment",
   "sabri-adgrid",
-  "metrics-ltv-cac"
+  "metrics-ltv-cac",
+  "brunson-epiphany-bridge",
+  "brunson-false-beliefs"
  ],
- "last_sent_date": "2026-12-23"
+ "last_sent_date": "2026-12-24"
 }
