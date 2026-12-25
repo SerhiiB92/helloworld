@@ -959,7 +959,14 @@
   "aeff098ce11f8c92",
   "dadc6269e133376e",
   "e14ebceb03dee935",
-  "8e78f6b1991e39d2"
+  "8e78f6b1991e39d2",
+  "403e39b98eb8f7fd",
+  "a68e015564354abd",
+  "acb71a9071f910cf",
+  "c7e77f81af701388",
+  "78395f752d4c2a97",
+  "c7a8366b5d4a5203",
+  "541842845721a829"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
@@ -971,7 +978,9 @@
   "sabri-adgrid",
   "metrics-ltv-cac",
   "brunson-epiphany-bridge",
-  "brunson-false-beliefs"
+  "brunson-false-beliefs",
+  "walker-mental-triggers",
+  "hormozi-guarantee"
  ],
- "last_sent_date": "2026-12-24"
+ "last_sent_date": "2026-12-25"
 }
