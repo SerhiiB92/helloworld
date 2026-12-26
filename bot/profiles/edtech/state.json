@@ -966,7 +966,14 @@
   "c7e77f81af701388",
   "78395f752d4c2a97",
   "c7a8366b5d4a5203",
-  "541842845721a829"
+  "541842845721a829",
+  "993f2394baa8e47e",
+  "efa398ada885d6f0",
+  "40988262ca8f6940",
+  "47305ea3a2e9ed2c",
+  "cda079d77bf31f47",
+  "f8ca5d5957e2b28f",
+  "57b3589145c7068f"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
@@ -980,7 +987,9 @@
   "brunson-epiphany-bridge",
   "brunson-false-beliefs",
   "walker-mental-triggers",
-  "hormozi-guarantee"
+  "hormozi-guarantee",
+  "walker-seed-launch",
+  "hormozi-give-give-ask"
  ],
- "last_sent_date": "2026-12-25"
+ "last_sent_date": "2026-12-26"
 }
