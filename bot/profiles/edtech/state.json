@@ -973,7 +973,14 @@
   "47305ea3a2e9ed2c",
   "cda079d77bf31f47",
   "f8ca5d5957e2b28f",
-  "57b3589145c7068f"
+  "57b3589145c7068f",
+  "6fffe60de41e2736",
+  "66c2f4663762e999",
+  "24512abde23be814",
+  "d113cd4e39b0b874",
+  "cc3fd9214c4255e8",
+  "70b1b0af8cd9c188",
+  "a2bbc174c5eaec81"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
@@ -989,7 +996,9 @@
   "walker-mental-triggers",
   "hormozi-guarantee",
   "walker-seed-launch",
-  "hormozi-give-give-ask"
+  "hormozi-give-give-ask",
+  "hormozi-core-four",
+  "creative-ugc"
  ],
- "last_sent_date": "2026-12-26"
+ "last_sent_date": "2026-12-27"
 }
