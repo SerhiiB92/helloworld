@@ -980,7 +980,14 @@
   "d113cd4e39b0b874",
   "cc3fd9214c4255e8",
   "70b1b0af8cd9c188",
-  "a2bbc174c5eaec81"
+  "a2bbc174c5eaec81",
+  "d8a2dabd15bd1933",
+  "762360cdf5a56e73",
+  "0243a369d28dffd6",
+  "57f7eb8a219ae931",
+  "21de7eb9b77095ef",
+  "1220190f81c0b7d7",
+  "035909c35ef75cf3"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
@@ -998,7 +1005,9 @@
   "walker-seed-launch",
   "hormozi-give-give-ask",
   "hormozi-core-four",
-  "creative-ugc"
+  "creative-ugc",
+  "brunson-hook-story-offer",
+  "hormozi-naming"
  ],
- "last_sent_date": "2026-12-27"
+ "last_sent_date": "2026-12-28"
 }
