@@ -987,7 +987,14 @@
   "57f7eb8a219ae931",
   "21de7eb9b77095ef",
   "1220190f81c0b7d7",
-  "035909c35ef75cf3"
+  "035909c35ef75cf3",
+  "cf5ab3ab23fc0fc2",
+  "eaca96f92dc62dd2",
+  "b4662253cdb8d096",
+  "ea822ca260b241c0",
+  "b45454eeeb390fba",
+  "63f66d63a6dd7fcc",
+  "fc41ad4d2616c018"
  ],
  "seen_evergreen": [
   "metrics-one-metric",
@@ -1007,7 +1014,9 @@
   "hormozi-core-four",
   "creative-ugc",
   "brunson-hook-story-offer",
-  "hormozi-naming"
+  "hormozi-naming",
+  "cialdini-social-proof",
+  "webinar-perfect"
  ],
- "last_sent_date": "2026-12-28"
+ "last_sent_date": "2026-12-29"
 }
