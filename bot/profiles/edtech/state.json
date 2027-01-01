@@ -1008,11 +1008,20 @@
   "4f97c476a15f72fa",
   "f3251477ce56260a",
   "29c6eb96bdf89a37",
-  "7d220b73d747e09c"
+  "7d220b73d747e09c",
+  "d70f3ddfc63ed1c6",
+  "4dd126725fcb19ac",
+  "c4507a6dcb2910e0",
+  "335cd3290312af2b",
+  "84c8feb9b3c11026",
+  "7b409056dfbbe68b",
+  "9e661eca7181046a"
  ],
  "seen_evergreen": [
   "walker-plf",
-  "hormozi-value-equation"
+  "hormozi-value-equation",
+  "brunson-value-ladder",
+  "cialdini-social-proof"
  ],
- "last_sent_date": "2026-12-31"
+ "last_sent_date": "2027-01-01"
 }
